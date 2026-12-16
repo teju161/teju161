@@ -1,5 +1,5 @@
 Hi, I'm Tejashwini G 👋
-🎓 Pre-final year Computer Science Engineering (AI) student at Ballari Institute of Technology and Management 🤖 Passionate about AI/ML, Computer Vision, and Software Development 🌱 Currently exploring AI-driven applications and cloud computing
+🎓final year Computer Science Engineering (AI) student at Ballari Institute of Technology and Management 🤖 Passionate about AI/ML, Computer Vision, and Software Development 🌱 Currently exploring AI-driven applications and cloud computing
 🛠️ Tech Stack
 � � � � � � �
 🚀 Featured Projects
